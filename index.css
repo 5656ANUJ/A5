@@ -1,0 +1,440 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* overflow: hidden; */
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+   color: #000;
+  background-color: #ffff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-inline: 50px;
+  margin-top: 30px;
+  gap: 250px;
+}
+.navbar .logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.navbar img {
+  width: 90px;
+}
+.navbar #hiring {
+  padding: 8px 10px;
+  background-color: #edded5;
+  color: black;
+  border-radius: 50px;
+  text-decoration: none;
+  border: none;
+}
+.navlist {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-inline: 30px;
+  gap: 50px;
+  list-style: none;
+}
+.navlist li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  font-weight: lighter;
+}
+.navlist li:hover {
+  text-decoration: underline;
+  transition: text-decoration cubic-bezier(0.55, 0.055, 0.675, 0.19) s
+    ease-in-out;
+}
+
+.navlist li button {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: black;
+  border-radius: 50px;
+  text-decoration: none;
+  border: solid 1.5px #000;
+}
+.navlist li button:hover {
+  background-color: #000;
+  color: #fff;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+hr {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: 0.5px solid #000;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 20px;
+  padding-inline: 100px;
+}
+.hero h1 {
+  font-size: 6.5vw;
+  font-weight: 100;
+  line-height: 1;
+  padding-top: 25vh;
+}
+.hero h3 {
+  font-size: 24px;
+  font-weight: lighter;
+}
+.hero button {
+  padding: 20px 30px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  border: solid 1.5px #000;
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.hero button:hover {
+  font-weight: 500;
+  transition:
+    font-weight 0.3s ease,
+    color 0.3s ease;
+}
+
+.features {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-inline: 100px;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.features .card {
+  width: 600px;
+  height: 400px;
+  background-color: #f4f4f5;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+.features .card h2 {
+  font-size: 1.8vw;
+  font-weight: 300;
+  color: #000;
+  background-color: #f4f4f5;
+}
+.features .card p {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 32px;
+  color: #52525b;
+  background-color: #f4f4f5;
+}
+
+.features .card a {
+  position: relative;
+  display: inline-block;
+  margin-top: 35px;
+  color: black;
+  background-color: #f4f4f5;
+  cursor:pointer;
+}
+
+.work{
+  margin-top: 20px;
+  padding-inline: 100px;
+}
+.work h2{
+  font-size: 1vw;
+  font-weight: 300;
+}
+.work .workheader{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.work .workheader h1{
+  font-size: 3vw;
+  font-weight: 300;
+}
+
+.work .workheader button{
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: #000;
+  border-radius: 50px;
+  text-decoration: none;
+  border: solid 1.5px #000;
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.work .workheader button:hover {
+  background-color: #000;
+  color: #fff;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.work .worklist{
+grid-template-columns: repeat(2, 1fr);
+display: grid;
+gap: 20px;
+
+}
+
+.work .worklist .workitem{
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.work .worklist .workitem img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+
+  transition: transform 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.work .worklist .workitem:hover img{
+  transform: scale(1.08);
+}
+.work .worklist .workitem .tag{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 5px;
+}
+.work .worklist .workitem .tag h2{
+  font-size: 20px;
+  font-weight: 300;
+}
+.work .worklist .workitem .tag button{
+  padding: 5px 8px;
+  background-color: #ffffff;
+  color: #000;
+  border-radius: 50px;
+  text-decoration: none;
+  border: solid 1.5px #000;
+  font-size: 14px;
+  font-weight: 100;
+}
+
+.work .worklist .workitem .tag button:hover {
+  background-color: #000;
+  color: #fff;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.values{
+  margin-top: 50px;
+  padding-inline: 100px;
+}
+
+.values .head{
+  font-size: 1vw;
+  font-weight: 300;
+}
+
+.values .valueslist1{
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  gap: 40px;
+}
+.values .valueslist1 .valuesitem1{
+  width: 300px;
+  height: 350px;
+  background-color:#F1F5F9;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 50px;
+}
+
+.values .valueslist1 .valuesitem1 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.values .valueslist1 .valuesitem1 h1{
+  font-size: 1.8vw;
+  font-weight: 100;
+}
+
+.values .valueslist1 .valuesitem1 button{
+  padding: 15px 30px;
+  background-color: #000;
+  color: #ffff;
+  border-radius: 50px;
+  text-decoration: none;
+  border: solid 1.5px #000;
+  font-size: 16px;
+  font-weight: 200;
+}
+
+
+.values .valueslist1 .valuesitem2{
+  width: 300px;
+  height: 350px;
+  background-color:#F1F6F5;
+  padding: 50px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+  text-transform: uppercase;
+}
+
+.values .valueslist1 .valuesitem2 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.values .valueslist1 .valuesitem2 h2{
+  font-size: 1.4vw;
+  font-weight: 100;
+
+}
+
+.values .valueslist1 .valuesitem3{
+  width: 300px;
+  height: 350px;
+  background-color:#F8F8F8;
+  padding: 50px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+  text-transform: uppercase;
+}
+
+.values .valueslist1 .valuesitem3 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.values .valueslist1 .valuesitem3 h2{
+  font-size: 1.4vw;
+  font-weight: 100;
+}
+
+.values .valueslist2{
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: start;
+  gap: 40px;
+  margin-top: 20px;
+}
+.values .valueslist2 .valuesitem1{
+  width: 300px;
+  height: 350px;
+  background-color:#F8F8F8;
+  padding: 50px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+  text-transform: uppercase;
+}
+
+.values .valueslist2 .valuesitem1 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.values .valueslist2 .valuesitem1 h2{
+  font-size: 1.4vw;
+  font-weight: 100;
+
+}
+
+.values .valueslist2 .valuesitem2{
+  width: 300px;
+  height: 350px;
+  background-color:#F8EDE3;
+  padding: 50px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+  text-transform: uppercase;
+}
+
+
+.values .valueslist2 .valuesitem2 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+
+.values .valueslist2 .valuesitem2 h2{
+  font-size: 1.4vw;
+  font-weight: 100;
+}
+
+.values .valueslist2 .valuesitem3{
+  width: 300px;
+  height: 350px;
+  background-color:#FFFAE7;
+  padding: 50px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+  text-transform: uppercase;
+}
+
+
+.values .valueslist2 .valuesitem3 h4{
+  font-size: 16px;
+  font-weight: 200;
+}
+
+.values .valueslist2 .valuesitem3 h2{
+  font-size: 1.4vw;
+  font-weight: 100;
+}
+
+
+
+
+
+
